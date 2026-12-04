@@ -1,4 +1,4 @@
-# Ap articulo_proteinicos_agentes IA
+[Versión en Texto Plano (fallback).txt](https://github.com/user-attachments/files/35894114/Version.en.Texto.Plano.fallback.txt)# Ap articulo_proteinicos_agentes IA
 En un app tienda Digital de articulos alimentarios y bebidas proteinicas la personas pueden iniciar sesion y pueden ver una galeria de articulos selecionar  articulo  el alimento + bebida y  agregarla al chat de IA para que le recomienda el consumo de calorias y proteina dependiendo el peso de la persona y la caloria o proteina q contiene dicho articulo que esta consultado al modelo IA por ejemplo para un control de fitnes los articulos agregados pueden ser guardados en un colección de usuario que contendra nombre y descripcion el chat de dara la opcion que si lo quere agregar a la coleccion la idea es que el chat pueda ser de guia para la nutricion. Usaré lenguajes de programación como Golang + Gin + FastAPI + React.js; usaremos SQLite3 para guardar los datos locales y Ollama como modelo de IA. Por último, mejoras: crear un carro de compras en la colección pero es una mejora para finalizar el app 
 
 1. Arquitectura de Componentes (tu stack)
@@ -19,7 +19,7 @@ En un app tienda Digital de articulos alimentarios y bebidas proteinicas la pers
 
 6. Versión en Texto Plano (fallback)
 
-[INICIO]
+   [Uploading[INICIO]
    │
    ▼
 [Login / Registro] ──(inválido)──> [Login / Registro]
@@ -81,7 +81,9 @@ En un app tienda Digital de articulos alimentarios y bebidas proteinicas la pers
 [Colección] ──> [Agregar al carrito] ──> [Carrito] ──> ¿Checkout?
                                                           │
                                               Sí ──> [Orden + Pago] ──> [Estado]
-                                              No ──> [Colección]
+                                              No ──> [Colección] Versión en Texto Plano (fallback).txt…]()
+
+
 
 
 
