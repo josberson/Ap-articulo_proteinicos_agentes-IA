@@ -1,10 +1,18 @@
+
+https://github.com/user-attachments/assets/b046623c-7eae-4f7b-ad3e-93ebbef8b8cf
 App articulo_proteinicos_agentes IA
 
 En un app tienda Digital de articulos alimentarios y bebidas proteinicas la personas pueden iniciar sesion y pueden ver una galeria de articulos selecionar  articulo  el alimento + bebida y  agregarla al chat de IA para que le recomienda el consumo de calorias y proteina dependiendo el peso de la persona y la caloria o proteina q contiene dicho articulo que esta consultado al modelo IA por ejemplo para un control de fitnes los articulos agregados pueden ser guardados en un colección de usuario que contendra nombre y descripcion el chat de dara la opcion que si lo quere agregar a la coleccion la idea es que el chat pueda ser de guia para la nutricion. Usaré lenguajes de programación como Golang + Gin + FastAPI + React.js; usaremos SQLite3 para guardar los datos locales y Ollama como modelo de IA. Por último, mejoras: crear un carro de compras en la colección pero es una mejora para finalizar el app 
 
+https://github.com/user-attachments/assets/98d00f23-8c00-4115-81e0-3ce0fab50512
+
+
+
 1. Arquitectura de Componentes (tu stack)
    
  <img width="8243" height="1516" alt="1  Arquitectura de Componentes (tu stack)" src="https://github.com/user-attachments/assets/36506fda-2ca1-4c53-b469-b18625ee9573" />
+
+
 
  3. Flujo Principal de Usuario
     
@@ -25,6 +33,22 @@ En un app tienda Digital de articulos alimentarios y bebidas proteinicas la pers
 <img width="724" height="622" alt="Versión en Texto Plano (fallback) 1" src="https://github.com/user-attachments/assets/1b079341-d80d-4ade-8990-d30ee5917221" />
 
 <img width="913" height="630" alt="Versión en Texto Plano (fallback) 2" src="https://github.com/user-attachments/assets/46bd1842-0ab4-4ae0-af0c-eac539c7db6d" />
+
+CREACION DE FRONTED 
+https://github.com/user-attachments/assets/ec61123e-206c-4880-9922-d121d4f7dfc0
+
+BACKEND PRELIMINAR
+https://github.com/user-attachments/assets/73fd9e1d-339a-4782-b625-b2b6417f91b3
+
+
+
+
+
+
+
+
+
+
 
 
 
