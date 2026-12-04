@@ -35,9 +35,11 @@ https://github.com/user-attachments/assets/98d00f23-8c00-4115-81e0-3ce0fab50512
 <img width="913" height="630" alt="Versión en Texto Plano (fallback) 2" src="https://github.com/user-attachments/assets/46bd1842-0ab4-4ae0-af0c-eac539c7db6d" />
 
 CREACION DE FRONTED 
+
 https://github.com/user-attachments/assets/ec61123e-206c-4880-9922-d121d4f7dfc0
 
 BACKEND PRELIMINAR
+
 https://github.com/user-attachments/assets/73fd9e1d-339a-4782-b625-b2b6417f91b3
 
 
