@@ -19,69 +19,9 @@ En un app tienda Digital de articulos alimentarios y bebidas proteinicas la pers
 
 6. Versión en Texto Plano (fallback)
 
-   [Uploading[INICIO]
-   │
-   ▼
-[Login / Registro] ──(inválido)──> [Login / Registro]
-   │ (válido)
-   ▼
-[Home: Galería de Artículos]
-   │
-   ▼
-[Seleccionar Artículo] ──> [Detalle: kcal / proteína / precio]
-   │
-   ├── Agregar alimento ──┐
-   ├── Agregar bebida ────┤
-   │                      ▼
-   │        [Lista temporal: alimento + bebida]
-   │                      │
-   │                      ▼
-   │              ¿Enviar al Chat IA?
-   │                 │        │
-   │               No│        │Sí
-   │                 ▼        ▼
-   │           [Galería]  [Vista Chat + Selección]
-   │                          │
-   │                          ▼
-   │              [Usuario confirma peso y objetivo]
-   │                          │
-   │                          ▼
-   │              POST /api/chat/analizar (FastAPI)
-   │                          │
-   │                          ▼
-   │              [Calcular totales kcal/proteína]
-   │                          │
-   │                          ▼
-   │              [Construir prompt + llamar Ollama]
-   │                          │
-   │                          ▼
-   │              [Chat: totales, % objetivo, recomendación]
-   │                          │
-   │                          ▼
-   │              ¿Guardar en colección?
-   │                 │              │
-   │               No│              │Sí
-   │                 │              ▼
-   │                 │    [Form: nombre + descripción]
-   │                 │              │
-   │                 │              ▼
-   │                 │    [POST /api/collections → SQLite]
-   │                 │              │
-   │                 └──────┬───────┘
-   │                        ▼
-   │              ¿Más preguntas al agente?
-   │                 │              │
-   │               Sí│              │No
-   │                 ▼              ▼
-   │           [Chat IA]      [Galería]
-   │
-   └── Volver ──> [Galería]
+<img width="724" height="622" alt="Versión en Texto Plano (fallback) 1" src="https://github.com/user-attachments/assets/1b079341-d80d-4ade-8990-d30ee5917221" />
 
---- MEJORA FUTURA ---
-[Colección] ──> [Agregar al carrito] ──> [Carrito] ──> ¿Checkout?
-                                                          │
-                                              Sí ──> [Orden + Pago] ──> [Estado]
-                                              No ──> [Colección] Versión en Texto Plano (fallback).txt…]()
+<img width="913" height="630" alt="Versión en Texto Plano (fallback) 2" src="https://github.com/user-attachments/assets/46bd1842-0ab4-4ae0-af0c-eac539c7db6d" />
 
 
 
